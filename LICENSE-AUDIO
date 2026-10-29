@@ -1,0 +1,24 @@
+The audio files under `sounds/` are copied unmodified from UI SFX
+(https://github.com/romainsimon/uisfx), version 0.4.0, commit
+9950fe66f993a6660dab9c2651dcbcd899ffd83b, where they live under
+`packages/uisfx/sounds`. They are covered by the UI SFX dedication below,
+reproduced verbatim from that repository's LICENSE-AUDIO file.
+
+----
+
+UI SFX audio assets are dedicated to the public domain under the Creative
+Commons CC0 1.0 Universal Public Domain Dedication.
+
+To the extent possible under law, Yuki Capital has waived all copyright and
+related or neighboring rights to the procedurally generated audio files in
+`packages/uisfx/sounds`.
+
+You may copy, modify, distribute, and use these files, including for commercial
+purposes, without asking permission. Attribution is appreciated but not
+required.
+
+This dedication does not apply to files under `.generated`, including any
+provider-backed research or evaluation output.
+
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+SPDX identifier: CC0-1.0
