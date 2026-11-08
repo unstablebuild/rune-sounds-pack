@@ -1,3 +1,17 @@
+terminal:
+  bell: uisfx-minimal-blocked
+browser:
+  tab_sounds:
+    hover: uisfx-minimal-hover
+    click: uisfx-minimal-select
+workspace:
+  tab_sounds:
+    hover: uisfx-minimal-hover
+    click: uisfx-minimal-select
+gui:
+  quick_menu_sounds:
+    hover: uisfx-minimal-hover
+    click: uisfx-minimal-press
 sounds:
   # Rune's built-in sounds play the minimal pack of UI SFX. To switch, replace
   # minimal with another pack: arcade, cinematic, dreamy, glass, mechanical,
@@ -943,17 +957,3 @@ sounds:
   uisfx-zen-volume-change: $RUNE_DATADIR/lib/$RUNE_PKG_ID/sounds/zen/volume-change.mp3
   uisfx-zen-wake: $RUNE_DATADIR/lib/$RUNE_PKG_ID/sounds/zen/wake.mp3
   uisfx-zen-warning: $RUNE_DATADIR/lib/$RUNE_PKG_ID/sounds/zen/warning.mp3
-terminal:
-  bell: uisfx-minimal-blocked
-browser:
-  tab_sounds:
-    hover: uisfx-minimal-hover
-    click: uisfx-minimal-select
-workspace:
-  tab_sounds:
-    hover: uisfx-minimal-hover
-    click: uisfx-minimal-select
-gui:
-  quick_menu_sounds:
-    hover: uisfx-minimal-hover
-    click: uisfx-minimal-press
