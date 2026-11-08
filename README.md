@@ -3,8 +3,8 @@
 The 936 interface sounds of [UI SFX](https://uisfx.com): twelve packs, each
 with the same 78 cues, registered as [sounds](https://docs.rune.build/learn/sounds)
 you can play from Rune. Installing the pack makes Rune's built-in `error`,
-`warning`, `info` and `success` sounds, and the terminal bell, play the
-minimal pack.
+`warning`, `info` and `success` sounds, the terminal bell, the tabs and the
+quick menu play the minimal pack.
 
 ## Sounds
 
@@ -73,16 +73,23 @@ pack:
 | `sounds.info` | `uisfx-minimal-info` |
 | `sounds.success` | `uisfx-minimal-success` |
 | `terminal.bell` | `uisfx-minimal-blocked` |
+| `browser.tab_sounds.hover` | `uisfx-minimal-hover` |
+| `browser.tab_sounds.click` | `uisfx-minimal-select` |
+| `workspace.tab_sounds.hover` | `uisfx-minimal-hover` |
+| `workspace.tab_sounds.click` | `uisfx-minimal-select` |
+| `gui.quick_menu_sounds.hover` | `uisfx-minimal-hover` |
+| `gui.quick_menu_sounds.click` | `uisfx-minimal-press` |
 
-The sounds play right away; the terminal bell changes after
-`workspacereload`. If your config already sets one of these, Rune keeps your
-value, so set it yourself as shown below.
+The built-in sounds play right away; the terminal bell, the tabs and the quick
+menu change after `themereload`. The quick menu plays sounds only when its
+buttons set a `sprite`. If your config already sets one of these, Rune keeps
+your value, so set it yourself as shown below.
 
 ## Switch sounds
 
-Point a built-in sound, the terminal bell or a
+Point a built-in sound, the terminal bell, the tabs, the quick menu or a
 [program status](https://docs.rune.build/learn/terminal/program-status#sounds)
-at any sound of the pack, then run `workspacereload`. For example, to play the
+at any sound of the pack, then run `themereload`. For example, to play the
 soft pack, and the `complete` cue when a program is done:
 
 ```yaml
@@ -93,6 +100,18 @@ sounds:
   success: uisfx-soft-success
 terminal:
   bell: uisfx-soft-blocked
+browser:
+  tab_sounds:
+    hover: uisfx-soft-hover
+    click: uisfx-soft-select
+workspace:
+  tab_sounds:
+    hover: uisfx-soft-hover
+    click: uisfx-soft-select
+gui:
+  quick_menu_sounds:
+    hover: uisfx-soft-hover
+    click: uisfx-soft-press
 program_status:
   sounds:
     done: uisfx-soft-complete
@@ -104,11 +123,15 @@ config["sounds"]["warning"] = "uisfx-soft-warning"
 config["sounds"]["info"] = "uisfx-soft-info"
 config["sounds"]["success"] = "uisfx-soft-success"
 config["terminal"]["bell"] = "uisfx-soft-blocked"
+config["browser"]["tab_sounds"] = {"hover": "uisfx-soft-hover", "click": "uisfx-soft-select"}
+config["workspace"]["tab_sounds"] = {"hover": "uisfx-soft-hover", "click": "uisfx-soft-select"}
+config["gui"]["quick_menu_sounds"] = {"hover": "uisfx-soft-hover", "click": "uisfx-soft-press"}
 config["program_status"]["sounds"]["done"] = "uisfx-soft-complete"
 ```
 
 To go back to Rune's built-in tones, remove the `error`, `warning`, `info` and
-`success` entries from `sounds` and set `terminal.bell` to `warning`.
+`success` entries from `sounds` and set `terminal.bell` to `warning`. To
+silence the tabs or the quick menu, set their `hover` and `click` to `""`.
 
 ## Play a sound from an alias
 
@@ -133,9 +156,9 @@ in Rune's Sounds guide for more.
 ## Test
 
 The test module checks that `config.yaml` registers every file under
-`sounds/` by its name and maps the built-in sounds and the terminal bell to the
-minimal pack. It also decodes every file with the MP3 decoder Rune uses, and
-checks that each fits in the 10 seconds Rune plays:
+`sounds/` by its name and maps the built-in sounds, the terminal bell, the tabs
+and the quick menu to the minimal pack. It also decodes every file with the
+MP3 decoder Rune uses, and checks that each fits in the 10 seconds Rune plays:
 
 ```sh
 cd tests

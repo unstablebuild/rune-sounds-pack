@@ -945,3 +945,15 @@ sounds:
   uisfx-zen-warning: $RUNE_DATADIR/lib/$RUNE_PKG_ID/sounds/zen/warning.mp3
 terminal:
   bell: uisfx-minimal-blocked
+browser:
+  tab_sounds:
+    hover: uisfx-minimal-hover
+    click: uisfx-minimal-select
+workspace:
+  tab_sounds:
+    hover: uisfx-minimal-hover
+    click: uisfx-minimal-select
+gui:
+  quick_menu_sounds:
+    hover: uisfx-minimal-hover
+    click: uisfx-minimal-press
