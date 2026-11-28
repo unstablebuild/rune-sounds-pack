@@ -1,8 +1,10 @@
-The audio files under `sounds/` are copied unmodified from UI SFX
+The audio files under `sounds/` are derived from UI SFX
 (https://github.com/romainsimon/uisfx), version 0.4.0, commit
 9950fe66f993a6660dab9c2651dcbcd899ffd83b, where they live under
-`packages/uisfx/sounds`. They are covered by the UI SFX dedication below,
-reproduced verbatim from that repository's LICENSE-AUDIO file.
+`packages/uisfx/sounds` as MP3 files. They were decoded, trimmed of the
+silence before each sound, and saved as 16-bit WAV files. They are covered by
+the UI SFX dedication below, reproduced verbatim from that repository's
+LICENSE-AUDIO file.
 
 ----
 

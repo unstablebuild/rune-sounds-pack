@@ -158,7 +158,7 @@ in Rune's Sounds guide for more.
 The test module checks that `config.yaml` registers every file under
 `sounds/` by its name and maps the built-in sounds, the terminal bell, the tabs
 and the quick menu to the minimal pack. It also decodes every file with the
-MP3 decoder Rune uses, and checks that each fits in the 10 seconds Rune plays:
+WAV decoder Rune uses, and checks that each fits in the 10 seconds Rune plays:
 
 ```sh
 cd tests
@@ -168,8 +168,9 @@ go test -count=1 ./...
 ## Credits and license
 
 The sounds are [UI SFX](https://github.com/romainsimon/uisfx) by Yuki Capital,
-copied unmodified from version 0.4.0. UI SFX dedicates them to the public
-domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/);
+from version 0.4.0, converted from MP3 to WAV with the silence before each
+sound trimmed so it plays the moment it is triggered. UI SFX dedicates them to
+the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/);
 see [LICENSE-AUDIO](LICENSE-AUDIO). Attribution is not required, but thank
 you to UI SFX for making them. You can
 [sponsor UI SFX](https://github.com/sponsors/romainsimon) on GitHub.
